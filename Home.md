@@ -1,30 +1,19 @@
-<div align="center">
-
 # BBot for Ariadne
 
-![!](https://count.getloli.com/get/@BBot-Graia?theme=rule34)
+理论上，这里应该有一些介绍
 
-基于 [Graia-Ariadne](../../../../GraiaProject/Ariadne) 搭建的高效、高性能哔哩哔哩推送 [QQ](../../../../project-mirai/mirai-api-http) 机器人
+## 必读系列
 
-</div>
+- [使用之前](https://github.com/djkcyl/BBot-Graia/wiki/before)
+- Well404提供的视频教程
 
-## 免责声明
+## 开始使用
 
-## 使用之前
+- [部署无头客户端](https://github.com/djkcyl/BBot-Graia/wiki/deploy-qq)
+- [部署BBot](https://github.com/djkcyl/BBot-Graia/wiki/deploy-bbot)
+- [填写配置文件](https://github.com/djkcyl/BBot-Graia/wiki/fill-config)
 
-- 配置需求
+## 出现问题
 
-## 开始部署
-
-- [部署Mirai](deploy-mirai.md)
-- [部署BBot](deploy-bbot.md)
-- [填写配置文件](fill-config.md)
-
-## 遇到问题
-
-- 常见问题
-- 寻求帮助
-
-## 视频教程
-
-待补充
+- [常见问题](https://github.com/djkcyl/BBot-Graia/wiki/faqs)
+- [寻求帮助](https://github.com/djkcyl/BBot-Graia/wiki/help)

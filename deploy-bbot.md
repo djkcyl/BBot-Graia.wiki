@@ -16,14 +16,19 @@
 
 在[发布页面](https://github.com/djkcyl/BBot-Graia/releases)中挑选您需求的发布版进行下载。通常来说，您可以选择最新的稳定版进行下载。
 
-在 Windows 平台上，您可以直接双击二进制包启动程序。
+### Windows
 
-在 Ubuntu 中，您需要先授予二进制包可执行权限(+x)后才可运行。
+1. 双击 `bbot-windows-<版本号>.exe`，根据提示生成运行脚本。
+2. 双击运行脚本。
+
+### Linux
+
+在 Linux 中，您需要先授予二进制包可执行权限(+x)后才可运行。
 
 ```bash
 # 请务必将文件名替换为您下载后的文件名，不要直接复制粘贴
-chmod +x bbot-ubuntu-1.0.0
-./bbot-ubuntu-1.0.0
+chmod +x bbot-ubuntu-<版本号>
+./bbot-ubuntu-<版本号>
 ```
 
 ## 使用源码部署
@@ -90,6 +95,19 @@ Linux 用户可使用对应平台的包管理工具进行安装，可参考 [git
 
 若您使用 pip 安装依赖后项目无法正常启动，请考虑使用 `poetry` 重新安装。
 
-### 初次运行
+### 运行程序
 
 在安装完毕依赖后，取决于您的安装方式，在**项目的根目录**中使用 `poetry run python main.py` 或 `python main.py` 来初次启动程序。
+
+## 初次运行
+
+无论您采用了哪种方式运行了 BBot，在初次运行(无配置文件)的情况下均会出现如下内容:
+
+```log
+<此处是一段日期> | ERROR    | core.bot_config:<module>:167 - 未找到配置文
+件，已为您创建默认配置文件（data\bot_config.yaml），请修改后重新启动
+```
+
+在**项目的根目录**的 `data` 文件夹中，会出现 `bot_config.yaml` 文件，请根据 [填写配置文件](https://github.com/djkcyl/BBot-Graia/wiki/fill-config) 中的提示完成配置文件的填写后再次启动 BBot 即可正常运行。
+
+若在使用中出现了异常问题，可先尝试根据 [常见问题](https://github.com/djkcyl/BBot-Graia/wiki/faqs) 和 [环境准备](https://github.com/djkcyl/BBot-Graia/wiki/run-env-preparation) 中的内容进行排查与修复，然后再尝试 [寻求帮助](https://github.com/djkcyl/BBot-Graia/wiki/help)。
