@@ -1,9 +1,10 @@
 # 部署 BBot
 
-在部署之前，您需要知道以下两点：
+在部署之前，您需要知道以下三点：
 
 - 本项目仅在 Ubuntu20.04LTS 及 Windows10 平台上进行测试，如果在使用其他平台时出现兼容性问题，请自行更换平台或为项目提交贡献进行适配。
 - 仅凭 BBot 是无法完成消息推送的，BBot 需要对应平台的无头客户端或API才可正常工作！详情请参考 [部署Mirai](deploy-mirai.md)) 进行配置。
+- 如果你是使用 Linux 平台进行部署的，请务必使用阅读 [使用之前 - screen](https://github.com/djkcyl/BBot-Graia/wiki/before#screen)，并使用 `screen` 进行部署(或其他你喜欢的方式)。
 
 ## 使用二进制包部署
 
@@ -110,4 +111,4 @@ Linux 用户可使用对应平台的包管理工具进行安装，可参考 [git
 
 在**项目的根目录**的 `data` 文件夹中，会出现 `bot_config.yaml` 文件，请根据 [填写配置文件](https://github.com/djkcyl/BBot-Graia/wiki/fill-config) 中的提示完成配置文件的填写后再次启动 BBot 即可正常运行。
 
-若在使用中出现了异常问题，可先尝试根据 [常见问题](https://github.com/djkcyl/BBot-Graia/wiki/faqs) 和 [环境准备](https://github.com/djkcyl/BBot-Graia/wiki/run-env-preparation) 中的内容进行排查与修复，然后再尝试 [寻求帮助](https://github.com/djkcyl/BBot-Graia/wiki/help)。
+若在使用中出现了异常问题，可先尝试根据 [常见问题](https://github.com/djkcyl/BBot-Graia/wiki/faqs) 和 [使用之前](https://github.com/djkcyl/BBot-Graia/wiki/before) 中的内容进行排查与修复，然后再尝试 [寻求帮助](https://github.com/djkcyl/BBot-Graia/wiki/help)。
