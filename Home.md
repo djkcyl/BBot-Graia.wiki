@@ -1,11 +1,19 @@
 # BBot for Ariadne
 
-理论上，这里应该有一些介绍
+<div align="center">
+
+![BBot-Graia](https://socialify.git.ci/djkcyl/BBot-Graia/image?description=1&font=Inter&logo=https%3A%2F%2Fgithub.com%2Fdjkcyl%2FBBot-Graia%2Fblob%2Fmaster%2Flogo.png%3Fraw%3Dtrue&owner=1&pattern=Circuit%20Board&theme=Dark)
+
+![!](https://count.aunly.cn/get/@BBot-Graia?theme=rule34)
+
+基于 [Graia-Ariadne](../../../../GraiaProject/Ariadne) 搭建的高效、高性能哔哩哔哩推送 [QQ](../../../../project-mirai/mirai-api-http) 机器人。
+
+</div>
 
 ## 必读系列
 
 - [使用之前](https://github.com/djkcyl/BBot-Graia/wiki/before)
-- Well404提供的视频教程
+- [Well404提供的视频教程](https://www.bilibili.com/video/BV16B4y137sx)
 
 ## 开始使用
 

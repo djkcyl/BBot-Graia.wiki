@@ -77,6 +77,8 @@ Linux 用户可使用对应平台的包管理工具进行安装，可参考 [git
 
 首先，请参考 [poetry官方文档](https://python-poetry.org/docs/#installation) 安装 poetry。
 
+> 如果您在使用官方的安装脚本失败的情况下，可尝试由我们提供的换源+汉化版本，但**我们无法保证您的安装不会因此出现问题**，请**谨慎使用**。 `curl -sSL https://a60.oss.aunly.cn/poetry/install-poetry-proxy.py | python3 -`
+
 在**项目的根目录**中，使用 `poetry install` 进行虚拟环境的创建及依赖的获取。
 
 >提示
