@@ -13,7 +13,6 @@
 ## 必读系列
 
 - [使用之前](https://github.com/djkcyl/BBot-Graia/wiki/before)
-- [Well404提供的视频教程](https://www.bilibili.com/video/BV16B4y137sx)
 
 ## 开始使用
 
