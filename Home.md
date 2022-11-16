@@ -10,6 +10,10 @@
 
 </div>
 
+## Docker 部署
+
+- [Docker](https://github.com/djkcyl/BBot-Graia/wiki/Docker)
+
 ## 必读系列
 
 - [使用之前](https://github.com/djkcyl/BBot-Graia/wiki/before)
