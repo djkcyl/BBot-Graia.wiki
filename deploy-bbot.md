@@ -11,7 +11,7 @@
 
 ## 使用一键安装脚本部署
 
-> 一键安装脚本仅限 Windows 使用
+> 一键安装脚本仅限拥有 Powershell 的 Windows 使用
 
 ```powershell
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
