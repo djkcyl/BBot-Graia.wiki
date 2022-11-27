@@ -11,11 +11,16 @@
 
 ## 使用一键安装脚本部署
 
-> 一键安装脚本仅限拥有 Powershell 的 Windows 使用
+> 一键安装脚本仅限拥有 Powershell 的 Windows 和 Ubuntu 使用
 
 ```powershell
+# Windows
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 irm https://raw.githubusercontent.com/djkcyl/BBot-Graia/web/install-bbot.ps1 | iex
+```
+```bash
+# Ubuntu
+curl -sSL https://raw.githubusercontent.com/djkcyl/BBot-Graia/web/install-bbot.sh | bash -
 ```
 
 ## 使用二进制包部署
