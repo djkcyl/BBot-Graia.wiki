@@ -6,6 +6,9 @@
 - 仅凭 BBot 是无法完成消息推送的，BBot 需要对应平台的无头客户端或API才可正常工作！详情请参考 [部署Mirai](deploy-mirai.md)) 进行配置。
 - 如果你是使用 Linux 平台进行部署的，请务必使用阅读 [使用之前 - screen](https://github.com/djkcyl/BBot-Graia/wiki/before#screen)，并使用 `screen` 进行部署(或其他你喜欢的方式)，又或者可以使用 Docker 部署。
 
+## 使用 Docker 部署
+[Docker 部署方案](https://github.com/djkcyl/BBot-Graia/wiki/Docker)
+
 ## 使用一键安装脚本部署
 
 > 一键安装脚本仅限 Windows 使用
