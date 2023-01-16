@@ -9,6 +9,15 @@
 ## 使用 Docker 部署
 [Docker 部署方案](https://github.com/djkcyl/BBot-Graia/wiki/Docker)
 
+## Pip 部署
+
+> 注意请先创建 venv 后再安装以避免污染系统环境
+
+```shell
+pip install aunly-bbot
+bbot run
+```
+
 ## 使用一键安装脚本部署
 
 > 一键安装脚本仅限拥有 Powershell 的 Windows 和 Ubuntu 使用
